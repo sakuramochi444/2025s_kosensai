@@ -1,4 +1,4 @@
-# 2025年高専祭 - マイコン × Python × Unityによる加速度センサ連携ダンジョンRPG
+# 2025年高専祭 - 身体連動型ダンジョンRPG
 
 ![System Overview](images/2025s_kosensai_full.png)
 
